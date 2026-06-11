@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mystery Movie Vault</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-cursor"></div>
+    <canvas id="ink-particles"></canvas>
+
+    <header class="top-bar">
+        <h1 class="brand interactable" onclick="switchScreen()">Mystery Movie Vault</h1>
+        <nav>
+            <a class="interactable" href="#movies">Movies</a>
+            <a class="interactable" href="#trailers">Trailers</a>
+            <a class="interactable" href="#feedback">Review</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="page-1" class="hero-section">
+            <div class="hero-card">
+                <p class="eyebrow">CASE FILE: CINEMA ARCHIVE</p>
+                <h2>Enter the world of movies, clues, ratings, and reviews.</h2>
+                <p class="hero-text">
+                    A mystery-themed movie review page created by <strong>Darshil Gehlot</strong> using HTML, CSS, and JavaScript.
+                    Explore movie cards, open trailer links, and submit your own review.
+                </p>
+                <button class="btn-primary interactable" onclick="switchScreen()">OPEN MOVIE FILES</button>
+            </div>
+        </section>
+
+        <section id="page-2" class="content-section hidden">
+            <section class="intro-panel">
+                <p class="eyebrow">ARCHIVE UNLOCKED</p>
+                <h2>Give Rating to the Movies</h2>
+                <p>
+                    This page is a beginner-friendly movie review project redesigned with a mysterious portfolio-style interface.
+                    It keeps the original movie-card idea but makes the design more polished, interactive, and GitHub-ready.
+                </p>
+                <div class="movie-tags">
+                    <span>RAW</span>
+                    <span>RRR</span>
+                    <span>Black Phone</span>
+                    <span>Devara</span>
+                    <span>Dhurandhar</span>
+                    <span>Project Hail Mary</span>
+                    <span>Oppenheimer</span>
+                    <span>Peaky Blinders: The Immortal Man</span>
+                </div>
+            </section>
+
+            <section class="cards-section" id="movies">
+                <h2 class="section-title">Movie Case Files</h2>
+                <div class="card-container">
+                    <article class="card interactable">
+                        <img class="movie-poster" src="https://static.moviecrow.com/marquee/vijays-beast-titled-raw-in-hindi-new-posters-out/195065_thumb_665.jpg" alt="RAW movie poster">
+                        <div class="card-body">
+                            <h3>RAW</h3>
+                            <p><strong>Cast:</strong> Vijay Thalapathy</p>
+                            <p><strong>Director:</strong> AR Murugadoss</p>
+                            <p><strong>Producer:</strong> Sun Pictures</p>
+                            <p><strong>Release Date:</strong> 11th Jan 2024</p>
+                            <p><strong>Genre:</strong> Action, Thriller</p>
+                            <p class="rating">Rating: ★★★★☆</p>
+                        </div>
+                    </article>
+
+                    <article class="card interactable">
+                        <img class="movie-poster" src="https://wallpapercave.com/wp/wp10944767.jpg" alt="RRR movie poster">
+                        <div class="card-body">
+                            <h3>RRR</h3>
+                            <p><strong>Cast:</strong> Ram Charan, Jr NTR</p>
+                            <p><strong>Director:</strong> S. S. Rajamouli</p>
+                            <p><strong>Producer:</strong> DVV Entertainment</p>
+                            <p><strong>Release Date:</strong> 25th March 2022</p>
+                            <p><strong>Genre:</strong> Action, Drama</p>
+                            <p class="rating">Rating: ★★★★★</p>
+                        </div>
+                    </article>
+
+                    <article class="card interactable">
+                        <img class="movie-poster" src="https://upload.wikimedia.org/wikipedia/en/7/7f/The_Black_Phone.jpg" alt="The Black Phone movie poster">
+                        <div class="card-body">
+                            <h3>Black Phone</h3>
+                            <p><strong>Cast:</strong> Ethan Hawke</p>
+                            <p><strong>Director:</strong> Scott Derrickson</p>
+                            <p><strong>Producer:</strong> Blumhouse Productions</p>
+                            <p><strong>Release Date:</strong> 24th June 2022</p>
+                            <p><strong>Genre:</strong> Horror, Thriller</p>
+                            <p class="rating">Rating: ★★★★☆</p>
+                        </div>
+                    </article>
+
+                    <article class="card interactable">
+                        <img class="movie-poster" src="https://wallpapercave.com/wp/wp12694295.jpg" alt="Devara movie poster">
+                        <div class="card-body">
+                            <h3>Devara</h3>
+                            <p><strong>Cast:</strong> Jr NTR</p>
+                            <p><strong>Director:</strong> Koratala Siva</p>
+                            <p><strong>Producer:</strong> Yuvasudha Arts</p>
+                            <p><strong>Release Date:</strong> 27th Sept 2024</p>
+                            <p><strong>Genre:</strong> Action, Drama</p>
+                            <p class="rating">Rating: ★★★★☆</p>
+                        </div>
+                    </article>
+
+                    <article class="card interactable">
+                        <img class="movie-poster" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQRZ2mLWU9CyyJ9-x4HxmQMRsHkmbki1DcPg&s" alt="Dhurandhar movie poster">
+                        <div class="card-body">
+                            <h3>Dhurandhar</h3>
+                            <p><strong>Cast:</strong> Ranveer Singh</p>
+                            <p><strong>Director:</strong> Aditya Dhar</p>
+                            <p><strong>Producer:</strong> Jio Studios</p>
+                            <p><strong>Status:</strong> Upcoming / Action Project</p>
+                            <p><strong>Genre:</strong> Action, Thriller</p>
+                            <p class="rating">Rating: Waiting...</p>
+                        </div>
+                    </article>
+
+                    <article class="card interactable">
+                        <img class="movie-poster" src="https://imgs.search.brave.com/-fjH8whuPyzgNcqDYtyqu5vcVrWAYh4N9ZYlTgh6RLM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/Y2luZW1hdGVyaWFs/LmNvbS9wLzI5N3gv/Z3FveWtkZ2svcHJv/amVjdC1oYWlsLW1h/cnktbW92aWUtcG9z/dGVyLW1kLmpwZz92/PTE3NzI4MjAyNDM" alt="Project Hail Mary movie poster">
+                        <div class="card-body">
+                            <h3>Project Hail Mary</h3>
+                            <p><strong>Cast:</strong> Ryan Gosling</p>
+                            <p><strong>Director:</strong> Phil Lord, Christopher Miller</p>
+                            <p><strong>Based On:</strong> Novel by Andy Weir</p>
+                            <p><strong>Status:</strong> Upcoming Sci-Fi Film</p>
+                            <p><strong>Genre:</strong> Sci-Fi, Adventure</p>
+                            <p class="rating">Rating: Waiting...</p>
+                        </div>
+                    </article>
+
+                    <article class="card interactable">
+                        <img class="movie-poster" src="https://upload.wikimedia.org/wikipedia/en/4/4a/Oppenheimer_%28film%29.jpg" alt="Oppenheimer movie poster">
+                        <div class="card-body">
+                            <h3>Oppenheimer</h3>
+                            <p><strong>Cast:</strong> Cillian Murphy</p>
+                            <p><strong>Director:</strong> Christopher Nolan</p>
+                            <p><strong>Producer:</strong> Syncopy, Atlas Entertainment</p>
+                            <p><strong>Release Date:</strong> 21st July 2023</p>
+                            <p><strong>Genre:</strong> Biography, Drama, History</p>
+                            <p class="rating">Rating: ★★★★★</p>
+                        </div>
+                    </article>
+
+                    <article class="card interactable">
+                        <img class="movie-poster" src="https://imgs.search.brave.com/KBhDbxJYDwxf-ykXL8h_IJ5QWGbylSMz9NlTT0wpmvY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLmVi/YXlpbWcuY29tL3Ro/dW1icy9pbWFnZXMv/Zy9EaGdBQWVTd1Zm/WnBRQ003L3MtbDUw/MC5qcGc" alt="Peaky Blinders The Immortal Man movie poster">
+                        <div class="card-body">
+                            <h3>Peaky Blinders: The Immortal Man</h3>
+                            <p><strong>Cast:</strong> Cillian Murphy</p>
+                            <p><strong>Creator:</strong> Steven Knight</p>
+                            <p><strong>Platform:</strong> Netflix Film</p>
+                            <p><strong>Status:</strong> Upcoming / Crime Drama</p>
+                            <p><strong>Genre:</strong> Crime, Drama</p>
+                            <p class="rating">Rating: Waiting...</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="links-section" id="trailers">
+                <h2 class="section-title">Trailer Links</h2>
+                <div class="links-container">
+                    <a class="trailer-btn interactable" href="https://www.youtube.com/watch?v=0q7bKjLa0Nc" target="_blank" rel="noopener noreferrer">RAW Trailer</a>
+                    <a class="trailer-btn interactable" href="https://www.youtube.com/watch?v=GY4BgdUSpbE" target="_blank" rel="noopener noreferrer">RRR Trailer</a>
+                    <a class="trailer-btn interactable" href="https://www.youtube.com/watch?v=3eGP6im8AZA" target="_blank" rel="noopener noreferrer">Black Phone Trailer</a>
+                    <a class="trailer-btn interactable" href="https://www.youtube.com/watch?v=NcCYq3bvlJM" target="_blank" rel="noopener noreferrer">Devara Trailer</a>
+                    <a class="trailer-btn interactable" href="https://www.youtube.com/watch?v=BKOVzHcjEIo" target="_blank" rel="noopener noreferrer">Dhurandhar Trailer</a>
+                    <a class="trailer-btn interactable" href="https://www.youtube.com/results?search_query=Project+Hail+Mary+trailer" target="_blank" rel="noopener noreferrer">Project Hail Mary Trailer</a>
+                    <a class="trailer-btn interactable" href="https://www.youtube.com/watch?v=uYPbbksJxIg" target="_blank" rel="noopener noreferrer">Oppenheimer Trailer</a>
+                    <a class="trailer-btn interactable" href="https://www.youtube.com/results?search_query=Peaky+Blinders+The+Immortal+Man+trailer" target="_blank" rel="noopener noreferrer">Peaky Blinders Trailer</a>
+                </div>
+            </section>
+
+            <section class="form-section" id="feedback">
+                <div class="form-header">
+                    <div>
+                        <p class="eyebrow">AUDIENCE REPORT</p>
+                        <h2>Submit Your Movie Review</h2>
+                    </div>
+                    <button id="fillFdbckBtn" class="btn-primary interactable" onclick="showFeedbackForm()">FILL REVIEW</button>
+                </div>
+
+                <form id="feedbackForm" class="review-form hidden">
+                    <button type="button" class="close-form interactable" onclick="closeFeedbackForm()">Close Form</button>
+
+                    <label for="name">Name</label>
+                    <input id="name" type="text" placeholder="Enter your name">
+
+                    <label for="age">Age</label>
+                    <input id="age" type="number" placeholder="Enter your age">
+
+                    <label for="email">Email</label>
+                    <input id="email" type="email" placeholder="Enter your email">
+
+                    <label for="movie">Movie Name</label>
+                    <input id="movie" type="text" placeholder="Which movie are you reviewing?">
+
+                    <label for="rating">Movie Rating</label>
+                    <input id="rating" type="number" placeholder="Rate from 1 to 10" min="1" max="10">
+
+                    <label for="review">Feedback</label>
+                    <textarea id="review" placeholder="Write your review here"></textarea>
+
+                    <button type="submit" class="btn-primary interactable">SUBMIT REVIEW</button>
+                </form>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by Darshil Gehlot | Learning Project</p>
+        <p>
+            <a class="interactable" href="https://github.com/Death-Slaughter" target="_blank" rel="noopener noreferrer">GitHub</a>
+            ·
+            <a class="interactable" href="https://www.linkedin.com/in/darshil-gehlot-4b72a9414" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
